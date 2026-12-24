@@ -1,0 +1,163 @@
+#app.wpmr-app {
+    display: flex;
+    height: 70vh;
+    min-height: 500px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+#app.wpmr-app #panel {
+    width: 360px; min-width: 300px; padding: 16px; background: #f8f9fa;
+    border-right: 1px solid #dee2e6; overflow-y: auto; display: flex;
+    flex-direction: column; gap: 14px; box-sizing: border-box;
+    -webkit-overflow-scrolling: touch;
+}
+#app.wpmr-app #panel h2 { font-size: 1.15rem; color: #212529; margin: 0; }
+#app.wpmr-app .field-group { display: flex; flex-direction: column; gap: 6px; }
+#app.wpmr-app .field-group label { font-size: 0.85rem; font-weight: 600; color: #495057; }
+#app.wpmr-app .search-row { display: flex; gap: 6px; min-width: 0; }
+#app.wpmr-app .search-row input {
+    flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid #ced4da;
+    border-radius: 6px; font-size: 16px; box-sizing: border-box;
+}
+#app.wpmr-app .search-row input:focus {
+    outline: none; border-color: #4dabf7; box-shadow: 0 0 0 3px rgba(77,171,247,0.15);
+}
+#app.wpmr-app .search-row button {
+    min-width: 44px; min-height: 44px; padding: 8px 12px;
+    border: 1px solid #ced4da; background: #fff; border-radius: 6px;
+    cursor: pointer; font-size: 0.9rem; box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+#app.wpmr-app .search-row button:hover { background: #e9ecef; }
+#app.wpmr-app .search-row button:active { background: #dee2e6; }
+#app.wpmr-app .quick-address-btn {
+    margin-top: 4px; font-size: 0.8rem; padding: 8px 10px; cursor: pointer;
+    background: #e7f5ff; border: 1px solid #4dabf7; border-radius: 6px;
+    color: #1971c2; min-height: 36px; text-align: left;
+    -webkit-tap-highlight-color: transparent;
+}
+#app.wpmr-app .quick-address-btn:hover { background: #d0ebff; }
+#app.wpmr-app .quick-address-btn:active { background: #a5d8ff; }
+#app.wpmr-app .search-results {
+    max-height: 150px; overflow-y: auto; border-radius: 6px;
+    -webkit-overflow-scrolling: touch;
+}
+#app.wpmr-app .search-results:empty { display: none; }
+#app.wpmr-app .search-item {
+    padding: 10px; background: #fff; border: 1px solid #e9ecef;
+    border-top: none; cursor: pointer; font-size: 0.8rem; color: #495057;
+    min-height: 40px; display: flex; align-items: center;
+    -webkit-tap-highlight-color: transparent;
+}
+#app.wpmr-app .search-item:first-child { border-top: 1px solid #e9ecef; border-radius: 6px 6px 0 0; }
+#app.wpmr-app .search-item:last-child { border-radius: 0 0 6px 6px; }
+#app.wpmr-app .search-item:hover, #app.wpmr-app .search-item:active { background: #e7f5ff; }
+#app.wpmr-app .coord-display {
+    font-size: 0.75rem; color: #868e96; padding: 4px 0;
+    word-wrap: break-word; overflow-wrap: break-word;
+}
+#app.wpmr-app .mode-selector {
+    display: flex; gap: 16px; padding: 4px 0; flex-wrap: wrap;
+}
+#app.wpmr-app .mode-selector label {
+    display: flex; align-items: center; gap: 6px; font-size: 0.85rem;
+    cursor: pointer; min-height: 32px; -webkit-tap-highlight-color: transparent;
+}
+#app.wpmr-app .route-profile-selector {
+    display: flex; gap: 16px; padding: 10px 12px; background: #fff;
+    border: 1px solid #dee2e6; border-radius: 8px; flex-wrap: wrap;
+}
+#app.wpmr-app .route-profile-selector label {
+    display: flex; align-items: center; gap: 6px; font-size: 0.85rem;
+    cursor: pointer; min-height: 32px; -webkit-tap-highlight-color: transparent;
+}
+#app.wpmr-app #build-route {
+    padding: 14px; background: #4dabf7; color: #fff; border: none;
+    border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer;
+    min-height: 48px; -webkit-tap-highlight-color: transparent;
+}
+#app.wpmr-app #build-route:hover:not(:disabled) { background: #339af0; }
+#app.wpmr-app #build-route:active:not(:disabled) { background: #228be6; }
+#app.wpmr-app #build-route:disabled { opacity: 0.5; cursor: not-allowed; }
+#app.wpmr-app #route-info {
+    padding: 12px; background: #fff; border-radius: 8px; border: 1px solid #dee2e6;
+}
+#app.wpmr-app #route-info h3 { font-size: 0.9rem; margin: 0 0 8px; color: #212529; }
+#app.wpmr-app #route-info p { font-size: 0.85rem; color: #495057; margin: 4px 0; }
+#app.wpmr-app .hidden { display: none; }
+#app.wpmr-app .hint {
+    font-size: 0.75rem; color: #868e96; margin: auto 0 0;
+    padding-top: 12px; border-top: 1px solid #e9ecef;
+}
+#app.wpmr-app #map { flex: 1; height: 100%; min-height: 400px; min-width: 0; }
+#app.wpmr-app .qr-section {
+    padding: 12px; background: #fff; border: 1px solid #dee2e6;
+    border-radius: 8px; text-align: center;
+}
+#app.wpmr-app .qr-section h3 { font-size: 0.9rem; margin: 0 0 4px; color: #212529; }
+#app.wpmr-app .qr-address { font-size: 0.75rem; color: #868e96; margin: 0 0 10px; }
+#app.wpmr-app .qr-box { display: flex; justify-content: center; margin: 8px 0; }
+#app.wpmr-app .qr-box svg { max-width: 160px; height: auto; }
+#app.wpmr-app .qr-hint { font-size: 0.7rem; color: #868e96; margin: 6px 0 0; }
+#app.wpmr-app .navigate-btn {
+    padding: 12px; background: #40c057; color: #fff; border: none;
+    border-radius: 8px; font-size: 0.9rem; font-weight: 600; cursor: pointer;
+    min-height: 48px; -webkit-tap-highlight-color: transparent;
+}
+#app.wpmr-app .navigate-btn:hover:not(:disabled) { background: #2f9e44; }
+#app.wpmr-app .navigate-btn:active:not(:disabled) { background: #2b8a3e; }
+#app.wpmr-app .navigate-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+#app.wpmr-app .admin-link {
+    margin: 0; padding-top: 8px; border-top: 1px solid #e9ecef; font-size: 0.8rem;
+}
+#app.wpmr-app .admin-link a { color: #1971c2; text-decoration: none; }
+#app.wpmr-app .admin-link a:hover { text-decoration: underline; }
+
+@media (max-width: 768px) {
+    #app.wpmr-app { flex-direction: column; height: auto; min-height: unset; border-radius: 0; border-left: none; border-right: none; }
+    #app.wpmr-app #panel { width: 100%; min-width: unset; max-height: 55vh; border-right: none; border-bottom: 1px solid #dee2e6; padding: 14px; }
+    #app.wpmr-app #map { height: 55vh; min-height: 300px; }
+}
+@media (max-width: 480px) {
+    #app.wpmr-app #panel { padding: 12px; gap: 12px; max-height: 60vh; }
+    #app.wpmr-app #panel h2 { font-size: 1.05rem; }
+    #app.wpmr-app .field-group label { font-size: 0.8rem; }
+    #app.wpmr-app .search-row { gap: 4px; }
+    #app.wpmr-app .search-row button { padding: 8px; min-width: 44px; }
+    #app.wpmr-app .mode-selector, #app.wpmr-app .route-profile-selector { gap: 12px; }
+    #app.wpmr-app .mode-selector label, #app.wpmr-app .route-profile-selector label { font-size: 0.8rem; }
+    #app.wpmr-app .route-profile-selector { padding: 8px 10px; }
+    #app.wpmr-app #build-route { padding: 12px; font-size: 0.95rem; }
+    #app.wpmr-app #route-info h3 { font-size: 0.85rem; }
+    #app.wpmr-app #route-info p { font-size: 0.8rem; }
+    #app.wpmr-app .qr-box svg { max-width: 140px; }
+    #app.wpmr-app #map { height: 50vh; min-height: 280px; }
+}
+@media (max-width: 360px) {
+    #app.wpmr-app #panel { padding: 10px; gap: 10px; }
+    #app.wpmr-app .search-row button { min-width: 40px; padding: 6px; }
+    #app.wpmr-app .mode-selector, #app.wpmr-app .route-profile-selector { flex-direction: column; gap: 6px; }
+    #app.wpmr-app #build-route { min-height: 44px; }
+    #app.wpmr-app .qr-box svg { max-width: 120px; }
+}
+@media (max-width: 900px) and (orientation: landscape) {
+    #app.wpmr-app { flex-direction: row; height: 100vh; min-height: 400px; }
+    #app.wpmr-app #panel { width: 340px; min-width: 280px; max-height: none; border-bottom: none; border-right: 1px solid #dee2e6; }
+    #app.wpmr-app #map { height: 100%; min-height: unset; }
+}
+@media (hover: none) {
+    #app.wpmr-app .search-row button:hover,
+    #app.wpmr-app .search-item:hover,
+    #app.wpmr-app #build-route:hover:not(:disabled),
+    #app.wpmr-app .quick-address-btn:hover,
+    #app.wpmr-app .navigate-btn:hover:not(:disabled) { background: inherit; }
+    #app.wpmr-app .search-row button:active { background: #dee2e6; }
+    #app.wpmr-app .search-item:active { background: #e7f5ff; }
+    #app.wpmr-app #build-route:active:not(:disabled) { background: #228be6; }
+    #app.wpmr-app .quick-address-btn:active { background: #a5d8ff; }
+    #app.wpmr-app .navigate-btn:active:not(:disabled) { background: #2b8a3e; }
+}
